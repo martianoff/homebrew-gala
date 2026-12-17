@@ -4,28 +4,28 @@
 class Gala < Formula
   desc "Functional programming language that transpiles to Go"
   homepage "https://gala.fyi"
-  version "0.107.0"
+  version "0.108.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/martianoff/gala/releases/download/0.107.0/gala-darwin-arm64"
-      sha256 "63a6f02393bc5527a785172302a64b749e9400e1885bbe9c854cea0b1caf83d5"
+      url "https://github.com/martianoff/gala/releases/download/0.108.0/gala-darwin-arm64"
+      sha256 "fcaec26f28afa87772c3dab2a499531d5997a8a3b47968b40ed346cc5bd83887"
     end
     on_intel do
-      url "https://github.com/martianoff/gala/releases/download/0.107.0/gala-darwin-amd64"
-      sha256 "c2b710d79346e09e4c44fbb86bdd8448c14c419245c3a732e75d128bd922a3f6"
+      url "https://github.com/martianoff/gala/releases/download/0.108.0/gala-darwin-amd64"
+      sha256 "9020c61357d85c78d72716b66f28c795b194adf45a823bc9c68c953c3a9409fa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/martianoff/gala/releases/download/0.107.0/gala-linux-arm64"
-      sha256 "7c932b36517530a8ee0f5279598cf6003ee8768f3dd2175450389f9921c0a328"
+      url "https://github.com/martianoff/gala/releases/download/0.108.0/gala-linux-arm64"
+      sha256 "e2450d3dd183fcefb76047e77ab830e7955d591738967422ef83b594b38f7c16"
     end
     on_intel do
-      url "https://github.com/martianoff/gala/releases/download/0.107.0/gala-linux-amd64"
-      sha256 "f6f8dc73388a4a0cb117f26fc10c0dd0e5c4cd2c1b7d6ebf0235d9e4ec974826"
+      url "https://github.com/martianoff/gala/releases/download/0.108.0/gala-linux-amd64"
+      sha256 "76eac7117ab5022e6ec1696cdd7402364a403da07e8c6cb3d30efaef1c1b3b2e"
     end
   end
 
